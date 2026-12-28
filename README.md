@@ -7,6 +7,8 @@ from 29 to 76 bar into a pipeline. Everything around it is built the way a real 
 a control system, data collection, cybersecurity zones, a twin that tracks the machine's health,
 and a web dashboard.
 
+![Dashboard: process diagram, alarms, performance and trends](docs/media/dashboard.png)
+
 ## What it does
 
 - **Simulates the plant.** A physics model of the compressor, cooler and scrubber, including surge
